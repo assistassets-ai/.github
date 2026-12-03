@@ -18,7 +18,7 @@ Public repository count checked against GitHub on 2026-12-04: 2 (`FinancialProof
   - Topics and search phrases: local-first financial analysis, Streamlit finance tool, local-first Streamlit stock analysis, market data exploration, historical technical indicators, yfinance dashboard, ARIMA, Monte Carlo, sentiment analysis, SQLite watchlist, PWA companion, market evidence review, no trading advice, no financial advice.
 
 - https://github.com/assistassets-ai/.github
-  - Default branch: `main`; latest public push observed on 2026-12-04.
+  - Default branch: `main`; latest public push observed on 2026-12-03.
   - Organization profile, community files, and machine-readable context for assistassets-ai.
   - The visible GitHub organization profile is `profile/README.md` (German translation: `profile/README_de.md`).
 

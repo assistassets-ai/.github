@@ -107,7 +107,7 @@ Additional local-first assistants are currently in private development and will 
 | Project | Default branch | Latest public push | Public role |
 |---|---:|---:|---|
 | [FinancialProof](https://github.com/assistassets-ai/FinancialProof) | `master` | 2026-11-15 | Active product repository |
-| [`.github`](https://github.com/assistassets-ai/.github) | `main` | 2026-12-04 | Active organization profile and public index |
+| [`.github`](https://github.com/assistassets-ai/.github) | `main` | 2026-12-03 | Active organization profile and public index |
 
 ## Discovery Focus
 

@@ -124,8 +124,8 @@ def test_activity_snapshot_integrity():
 
     assert "2026-11-15" in en_content
     assert "15.11.2026" in de_content
-    assert "2026-12-04" in en_content
-    assert "04.12.2026" in de_content
+    assert "2026-12-03" in en_content
+    assert "03.12.2026" in de_content
 
 
 def test_ecosystem_cross_linking():
