@@ -1,6 +1,6 @@
 # assistassets-ai
 
-<!-- public-index-last-checked: 2026-11-05 -->
+<!-- public-index-last-checked: 2026-12-04 -->
 
 <p align="center">
   🌐 <strong>English</strong> | <a href="README_de.md"><strong>Deutsch</strong></a>
@@ -19,7 +19,7 @@
   <a href="https://github.com/assistassets-ai/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/Security_SLA-48h_Response-brightgreen?style=for-the-badge" alt="Security SLA: 48h Response" /></a>
   <a href="#use-boundary"><img src="https://img.shields.io/badge/Policy-No--Advice%20Boundary-e74c3c?style=for-the-badge" alt="No Advice Boundary" /></a>
   <a href="https://github.com/assistassets-ai/.github/blob/main/llms.txt"><img src="https://img.shields.io/badge/Context-llms.txt-orange?style=for-the-badge" alt="llms.txt Context" /></a>
-  <a href="https://github.com/assistassets-ai"><img src="https://img.shields.io/badge/Verified-2026--11--05-blue?style=for-the-badge" alt="Verified 2026-11-05" /></a>
+  <a href="https://github.com/assistassets-ai"><img src="https://img.shields.io/badge/Verified-2026--12--04-blue?style=for-the-badge" alt="Verified 2026-12-04" /></a>
   <a href="README_de.md"><img src="https://img.shields.io/badge/Language-Deutsch-blue?style=for-the-badge" alt="German Version" /></a>
 </p>
 
@@ -82,7 +82,7 @@ graph TD
 
 This public profile intentionally lists public repositories only. Private or internal repositories are intentionally omitted from the public index.
 
-Verified public index: `FinancialProof` and `.github` were checked against the live GitHub organization on **2026-11-05**. No active public repository is missing from this directory.
+Verified public index: `FinancialProof` and `.github` were checked against the live GitHub organization on **2026-12-04**. No active public repository is missing from this directory.
 
 Additional local-first assistants are currently in private development and will be added to this directory once they are ready for public release.
 
@@ -106,8 +106,8 @@ Additional local-first assistants are currently in private development and will 
 
 | Project | Default branch | Latest public push | Public role |
 |---|---:|---:|---|
-| [FinancialProof](https://github.com/assistassets-ai/FinancialProof) | `master` | 2026-10-15 | Active product repository |
-| [`.github`](https://github.com/assistassets-ai/.github) | `main` | 2026-11-05 | Active organization profile and public index |
+| [FinancialProof](https://github.com/assistassets-ai/FinancialProof) | `master` | 2026-11-15 | Active product repository |
+| [`.github`](https://github.com/assistassets-ai/.github) | `main` | 2026-12-04 | Active organization profile and public index |
 
 ## Discovery Focus
 

@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Maintenance & Health Audit (2026-12-04)
+- Re-checked the live GitHub organization inventory: `FinancialProof` and `.github` are the 2 active public repositories; no active public repository is missing from the directory.
+- Refreshed the public activity snapshot with the latest observed `FinancialProof` push (2026-11-15) and this `.github` profile update (2026-12-04).
+- Synchronized the verification date across the English and German profile pages, root README, and `llms.txt`; the existing visual layout and search vocabulary remain clear and complete.
+- Updated the existing profile parity assertions to the current verification and activity dates.
+
 ### Maintenance & Health Audit (2026-11-05)
 - Re-verified via live GitHub API that `FinancialProof` (`master`, latest observed push 2026-10-15) and `.github` (`main`, current profile maintenance push 2026-11-05) remain the active public repositories (2 active public repositories in total).
 - Preserved zero-private-leak invariant: all 9 private and internal repositories remain strictly excluded from all public-facing profile documents and `llms.txt`.
