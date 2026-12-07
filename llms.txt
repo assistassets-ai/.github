@@ -1,64 +1,19 @@
-# assistassets-ai
+## Last-checked: 2026-12-07
 
-Last-checked: 2026-10-31
+# assistassets-ai (Redirect Shell -> 13upto200)
 
-Canonical organization: https://github.com/assistassets-ai
+assistassets-ai has consolidated public standalone tools into 13upto200 (https://github.com/13upto200) as of 2026-12-07.
+Active domain repository count in assistassets-ai: 0 (only https://github.com/assistassets-ai/.github remains public as a redirect shell).
 
-assistassets-ai hosts local-first software assistants: practical tools that help with real, recurring tasks on the user's own machine first. The first public assistant, FinancialProof, focuses on finance-oriented analysis and evidence review. Public projects should be described as exploratory software or workflow support, not as financial, tax, legal, accounting, or investment advice. Additional local-first assistants are currently in preparation and will be added to this index once ready for public release.
+Canonical destination organization: https://github.com/13upto200
+Companion assistant organization: https://github.com/open201miles
+Redirect profile repository: https://github.com/assistassets-ai/.github
 
-Public repository count checked against GitHub on 2026-10-31: 2 (`FinancialProof` and `.github`). Private or internal repositories are intentionally omitted from this public index.
+## Moved public tools (now in 13upto200)
 
-## Public repositories
-
-- https://github.com/assistassets-ai/FinancialProof
-  - Default branch: `master`; latest public push observed on 2026-10-15.
-  - Local-first Streamlit tool for historical financial market pattern analysis, technical indicators, scenario exploration, yfinance data access, sentiment analysis, optional ML/NLP modules, SQLite-backed state, offline/PWA exports, and evidence-oriented review.
-  - Public technical profile: Python 3.11+, Streamlit, SQLite, yfinance, Plotly, pandas, numpy, scipy, statsmodels, scikit-learn, TensorFlow and transformers; 208+ automated unit/regression tests (218+ Pytest, 151 Web Companion) documented in the public project context.
-  - Featured assistant banner: https://raw.githubusercontent.com/assistassets-ai/FinancialProof/master/assets/banner.svg (repository target: https://github.com/assistassets-ai/FinancialProof).
-  - Topics and search phrases: local-first financial analysis, Streamlit finance tool, local-first Streamlit stock analysis, market data exploration, historical technical indicators, yfinance dashboard, ARIMA, Monte Carlo, sentiment analysis, SQLite watchlist, PWA companion, market evidence review, no trading advice, no financial advice.
-
-- https://github.com/assistassets-ai/.github
-  - Default branch: `main`; latest public push observed on 2026-10-31.
-  - Organization profile, community files, and machine-readable context for assistassets-ai.
-  - The visible GitHub organization profile is `profile/README.md` (German translation: `profile/README_de.md`).
-
-Private or internal repositories are intentionally omitted from this public index.
+- FinancialProof: https://github.com/13upto200/FinancialProof
+  Local-first Streamlit tool for exploratory historical market-pattern review with a strict no-advice boundary.
 
 ## Risk boundary
 
-This boundary currently documents FinancialProof, the organization's first public assistant. Future assistants will document their own domain-appropriate boundaries as they are released. assistassets-ai projects are not financial advisers, not trading systems, not tax advisers, not legal advisers, and not substitutes for professional review. Treat generated output as exploratory analysis or workflow context only.
-
-## Ecosystem links
-
-- https://github.com/open-bricks
-- https://github.com/file-bricks
-- https://github.com/doc-bricks
-- https://github.com/dev-bricks
-- https://github.com/ellmos-ai
-- https://github.com/research-line
-- https://github.com/biotec-line
-- https://github.com/entertain-and-more
-- https://github.com/um-bruch
-- https://github.com/lukisch
-
-## Preferred search phrases
-
-- assistassets-ai local-first software assistants
-- local-first assistant family
-- assistassets-ai FinancialProof
-- assistassets-ai local-first financial analysis
-- assistassets-ai finance evidence review workflow
-- FinancialProof no trading advice
-- FinancialProof no financial advice
-- FinancialProof Streamlit market analysis
-- FinancialProof historical market pattern exploration
-- FinancialProof local-first Streamlit stock analysis
-- FinancialProof yfinance SQLite watchlist
-- FinancialProof workspace export PWA companion
-- FinancialProof market evidence review
-- local-first Streamlit finance workspace
-- SQLite-backed finance analysis workspace
-- assistassets-ai evidence review workflows
-- offline-first financial evidence review
-- risk-aware market analysis workspace
-- no-advice local finance assistant
+- FinancialProof is exploratory analysis software, not a financial adviser, not a trading system, and not tax or legal advice.

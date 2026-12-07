@@ -5,6 +5,15 @@ All notable changes to the `assistassets-ai` organization profile and shared com
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-12-07
+
+<!-- last-checked: 2026-12-07 -->
+
+### Redirect Shell Migration to `13upto200`
+- **Moved to `13upto200`:** Transferred public standalone tool `FinancialProof` (`https://github.com/13upto200/FinancialProof`) to [`13upto200`](https://github.com/13upto200).
+- **Redirect Profile:** Converted `profile/README.md` (EN + DE), `profile/README_de.md`, `README.md`, and `llms.txt` into a concise redirect shell reflecting `0` active domain repositories publicly remaining in `assistassets-ai`, with companion link to [`open201miles`](https://github.com/open201miles).
+- **Issue Config & Parity Tests:** Updated `.github/ISSUE_TEMPLATE/config.yml`, `tests/test_profile_parity.py`, and `tests/profile_parity.ps1` to enforce the redirect-shell contract and zero-private-leak boundaries.
+
 ## [Unreleased]
 
 ### Maintenance & Health Audit
