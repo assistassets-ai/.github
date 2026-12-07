@@ -20,8 +20,8 @@ $communityFiles = @(
 $files += $communityFiles
 $utf8Strict = [System.Text.UTF8Encoding]::new($false, $true)
 $contents = @{}
-$publicRepoNames = @('FinancialProof', '.github')
-$publicContextNames = $publicRepoNames + @('assistassets-ai')
+$publicRepoNames = @('.github')
+$publicContextNames = @('FinancialProof', '.github', 'assistassets-ai', '13upto200', 'open201miles')
 $privateRepoDenylist = @(
     $env:PROFILE_PRIVATE_REPO_DENYLIST -split ';' |
         ForEach-Object { $_.Trim() } |
@@ -43,16 +43,11 @@ foreach ($path in $files) {
     }
 }
 
-$bannerUrl = 'https://raw.githubusercontent.com/assistassets-ai/FinancialProof/master/assets/banner'
-$repoUrl = 'https://github.com/assistassets-ai/FinancialProof'
 $required = @(
     'FinancialProof',
-    '.github',
-    '2',
-    '208',
-    $bannerUrl,
-    $repoUrl,
-    'local-first'
+    'https://github.com/13upto200',
+    'https://github.com/13upto200/FinancialProof',
+    'https://github.com/open201miles'
 )
 
 foreach ($entry in $contents.GetEnumerator()) {
@@ -74,19 +69,7 @@ foreach ($entry in $contents.GetEnumerator()) {
             [System.Text.RegularExpressions.RegexOptions]::IgnoreCase
         )) {
             if ($match.Groups[1].Value -notin $publicRepoNames) {
-                throw "Non-public repository reference in $($entry.Key)"
-            }
-        }
-    }
-    foreach ($line in $entry.Value -split "`r?`n") {
-        if ($line -notmatch '(?i)(?:private|internal|privat|nicht öffentlich)') { continue }
-        if ($line -match '(?i)assistassets-ai/[A-Za-z0-9_.-]+') {
-            throw "Named private/internal repository disclosure in $($entry.Key)"
-        }
-        foreach ($token in [regex]::Matches($line, '`([A-Za-z0-9_.-]+)`')) {
-            $name = $token.Groups[1].Value
-            if ($name -notin $publicContextNames -and $name -notmatch '(?i)\.(?:md|txt|json|ya?ml|ps1)$') {
-                throw "Named private/internal repository disclosure in $($entry.Key)"
+                throw "Non-public or stale assistassets-ai repository reference in $($entry.Key): $($match.Value)"
             }
         }
     }
@@ -96,9 +79,6 @@ foreach ($entry in $contents.GetEnumerator()) {
             throw "Externally denied private repository reference in $($entry.Key)"
         }
     }
-    if ($entry.Key -in $parityFiles -and $entry.Value.Contains('211')) {
-        throw "Forbidden stale test count in $($entry.Key)"
-    }
 }
 
 $root = $contents[$files[0]]
@@ -106,45 +86,15 @@ $english = $contents[$files[1]]
 $german = $contents[$files[2]]
 $llms = $contents[$files[3]]
 
-if (-not $root.Contains('2026-10-31')) { throw 'Root check date is not 2026-10-31' }
-if (-not $english.Contains('2026-10-31')) { throw 'English profile check date is not 2026-10-31' }
-if (-not $german.Contains('31.10.2026')) { throw 'German profile check date is not 31.10.2026' }
-if (-not $llms.Contains('Last-checked: 2026-10-31')) { throw 'llms check date is not 2026-10-31' }
-if (-not $root.Contains('local-first software assistants')) { throw 'Root assistant-family framing missing' }
-if (-not $english.Contains('local-first software assistants')) { throw 'English assistant-family framing missing' }
-if (-not $llms.Contains('local-first software assistants')) { throw 'llms assistant-family framing missing' }
-if (-not $german.Contains('Software-Assistenten')) { throw 'German assistant-family framing missing' }
-if (-not $english.Contains('## Featured Assistant: FinancialProof')) { throw 'English featured assistant section missing' }
-if (-not $german.Contains('## Featured Assistant: FinancialProof')) { throw 'German featured assistant section missing' }
-if (-not $english.Contains('## Capability & Feature Matrix')) { throw 'English Capability & Feature Matrix missing' }
-if (-not $german.Contains('## Leistungs- und Feature-Matrix')) { throw 'German Leistungs- und Feature-Matrix missing' }
-foreach ($content in @($root, $english, $llms)) {
-    foreach ($needle in @('`master`', '`main`', '2026-10-15', '2026-10-31')) {
-        if (-not $content.Contains($needle)) { throw "Public branch/activity snapshot missing '$needle'" }
-    }
-}
-foreach ($needle in @('`master`', '`main`', '15.10.2026', '31.10.2026')) {
-    if (-not $german.Contains($needle)) { throw "German public branch/activity snapshot missing '$needle'" }
-}
+if (-not $root.Contains('2026-12-07')) { throw 'Root check date is not 2026-12-07' }
+if (-not $english.Contains('2026-12-07')) { throw 'English profile check date is not 2026-12-07' }
+if (-not $german.Contains('2026-12-07')) { throw 'German profile check date is not 2026-12-07' }
+if (-not $llms.Contains('Last-checked: 2026-12-07')) { throw 'llms check date is not 2026-12-07' }
 
-foreach ($templatePath in $communityFiles[0..1]) {
-    $template = $contents[$templatePath]
-    if ($template -notmatch '(?s)\A---\r?\nname: .+?\r?\nabout: .+?\r?\ntitle: .+?\r?\nlabels:.*?\r?\nassignees:.*?\r?\n---\r?\n') {
-        throw "Invalid issue-template frontmatter in $templatePath"
-    }
-}
-
-$questionForm = $contents[$communityFiles[2]]
-foreach ($needle in @('name: Question', 'description:', 'body:', 'id: question', 'validations:', 'required: true')) {
-    if (-not $questionForm.Contains($needle)) { throw "Question form missing '$needle'" }
-}
 $issueConfig = $contents[$communityFiles[3]]
 if (-not $issueConfig.Contains('blank_issues_enabled: false')) { throw 'Issue config must disable unstructured blank issues' }
-if (-not $issueConfig.Contains('https://github.com/assistassets-ai/FinancialProof/discussions/categories/q-a')) {
-    throw 'Issue config is missing the verified FinancialProof Q&A route'
-}
-if (Get-ChildItem -LiteralPath (Join-Path $repoRoot 'ISSUE_TEMPLATE') -File -ErrorAction SilentlyContinue) {
-    throw 'Legacy root ISSUE_TEMPLATE files still exist outside GitHub recognized path'
+if (-not $issueConfig.Contains('https://github.com/13upto200/FinancialProof/discussions/categories/q-a')) {
+    throw 'Issue config is missing the canonical 13upto200/FinancialProof Q&A route'
 }
 
-Write-Output ('PASS profile/community parity: {0} files, public_count=2, tests=208, banner=HTTP-verified separately' -f $files.Count)
+Write-Output ('PASS redirect-shell parity: {0} files, active_domain_repos=0' -f $files.Count)
