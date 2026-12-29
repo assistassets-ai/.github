@@ -7,7 +7,6 @@
   <a href="https://github.com/13upto200"><img src="https://img.shields.io/badge/Umgezogen_nach-13upto200-0A2540?style=for-the-badge&logo=github" alt="Umgezogen nach 13upto200"></a>
   <a href="https://github.com/assistassets-ai"><img src="https://img.shields.io/badge/Aktive_Fach--Repos-0_(Wegweiser)-lightgrey?style=for-the-badge" alt="0 aktive Fach-Repos"></a>
   <a href="https://github.com/open201miles"><img src="https://img.shields.io/badge/Schwester--Org-open201miles-1D4ED8?style=for-the-badge&logo=github" alt="Schwester-Org: open201miles"></a>
-  <a href="https://github.com/assistassets-ai/.github/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/Gepr%C3%BCft-2026--12--07-blue?style=for-the-badge" alt="Geprüft 2026-12-07"></a>
   <a href="README.md"><img src="https://img.shields.io/badge/Language-English-lightgrey?style=for-the-badge" alt="English Version"></a>
 </p>
 
