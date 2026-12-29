@@ -7,17 +7,19 @@ If you discover a security vulnerability or security concern within any reposito
 1. **Do NOT open a public issue** or disclose vulnerability details publicly before a fix is available.
 2. Use [GitHub Security Advisories](https://docs.github.com/en/code-security/security-advisories) on the affected repository to create a private draft advisory.
 3. Or contact the maintainers directly via email:
-   - `security@open-bricks.org`
-   - `lukas@open-bricks.org`
-   - `support@lukasgeiger.com`
+   - `kontakt@lukas-geiger-ai.de`
 
 ---
 
 ## Response Timeline / Reaktionszeit
 
-- **Acknowledgment:** Within 48 hours (best effort, guaranteed within 7 days)
-- **Initial Assessment & Triage:** Within 5 business days (7 to 14 calendar days)
-- **Fix & Disclosure Coordination:** Best effort, typically within 30 days depending on severity
+This is a small open-source project. The times below are goals, not commitments.
+
+Dies ist ein kleines Open-Source-Projekt. Die folgenden Zeiten sind Ziele, keine Zusagen.
+
+- **Acknowledgment / Eingangsbestätigung:** within 48 hours / innerhalb von 48 Stunden
+- **Initial assessment / Erste Einschätzung:** within 7 to 14 days / innerhalb von 7 bis 14 Tagen
+- **Fix / Behebung:** typically within 30 days, depending on severity / meist innerhalb von 30 Tagen, je nach Schwere
 
 ---
 
